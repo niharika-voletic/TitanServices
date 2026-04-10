@@ -33,4 +33,8 @@ public class TitanController {
         return "titan/watchProfile";
     }
 
+    @GetMapping("/mainDashboard")
+    public String mainDashboard() {
+        return "titan/mainDashboard";
+    }
 }
