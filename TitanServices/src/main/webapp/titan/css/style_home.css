@@ -1,0 +1,239 @@
+@charset "ISO-8859-1";
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+/* New Green Color Preset */
+:root {
+  --header: #388E3C; /* Medium green for header */
+  --navbar: #256829; /* Darker green for navbar */
+  --menu-color: #66BB6A; /* Bright green for menu */
+  --alert: #C8E6C9; /* Soft mint green for alert */
+  --font1: #ffffff; /* White text */
+  --font2: #ffffff; /* White text */
+  --shadow: #E8F5E9; /* Soft green background for shadows */
+  --tab-font: #66BB6A; /* Bright green for tab font */
+}
+
+body {
+  color: #000;
+  font-weight: bold;
+}
+
+.navbar-brand {
+  height: 100% !important;
+  padding: 15px 15px 5px !important;
+}
+
+.navbar {
+  margin-bottom: 5px;
+}
+
+#satyamev-jayte {
+  padding-top: 10%;
+  width: 80%;
+  height: 100%;
+}
+
+.navbar-default .navbar-text {
+  color: var(--navbar); /* Darker green for text */
+  text-align: justify;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.ticker {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  height: 50px;
+  margin: 0;
+  padding: 0;
+  color: var(--font1);
+}
+
+.news {
+  width: 90%;
+  background: var(--header);
+}
+
+.title {
+  width: 10%;
+  text-align: center;
+  background: var(--alert);
+  position: relative;
+}
+
+.title h5 {
+  font-size: 20px;
+  margin-top: 12%;
+  font-weight: bold;
+}
+
+.news marquee {
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.news-content p {
+  display: inline;
+}
+
+.top-padding {
+  width: 100%;
+  margin-top: 13%;
+}
+
+.layout-container {
+  margin: 5%;
+}
+
+.layout-main-grid1 {
+  margin-top: 3%;
+}
+
+.layout-tabs {
+  color: var(--tab-font);
+}
+
+.alert {
+  width: 100%;
+  margin-top: 3%;
+  margin-bottom: 3%;
+  font-size: 12px;
+}
+
+.login-header {
+  background: var(--header);
+  color: var(--font1);
+}
+
+.login-header h4 {
+  font-size: 16px;
+  padding: 2%;
+  font-weight: bold;
+  border-width: 1px;
+  margin-bottom: 0;
+}
+
+.login-card-body {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #ddd;
+  border-top-width: 0;
+  background: var(--shadow);
+  padding: 15px;
+}
+
+.layout-thead {
+  background: var(--header);
+  color: var(--font1);
+}
+
+.layout-card-header {
+  background: var(--header);
+  color: var(--font1);
+}
+
+.layout-card-header h4 {
+  font-size: 16px;
+  padding: 0.8%;
+  font-weight: bold;
+  border-width: 1px;
+  margin-bottom: 0;
+}
+
+.layout-card-body {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #ddd;
+  border-top-width: 0;
+  background: var(--shadow);
+  padding: 10px 1px 1px 1px;
+  margin-bottom: 80px;
+}
+
+.list-group-item:first-child {
+  border-radius: 0;
+}
+
+.list-group-item:last-child {
+  border-radius: 0;
+}
+
+.layout-item {
+  background: var(--menu-color);
+  color: var(--font2);
+}
+
+/* Footer Section */
+footer {
+  background: var(--navbar); /* Darker green for footer background */
+  color: var(--font1); /* White text for the footer */
+  padding: 20px 0;
+  text-align: center;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer .footer-links {
+  margin-top: 10px;
+}
+
+footer .footer-links a {
+  color: var(--font1);
+  margin: 0 15px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+footer .footer-links a:hover {
+  color: var(--menu-color); /* Bright green on hover */
+}
+
+footer .footer-copy {
+  font-size: 12px;
+  margin-top: 20px;
+  color: var(--alert); /* Soft mint green for the copyright text */
+}
+
+/* Ensure footer stays at the bottom of the page */
+body {
+  padding-bottom: 80px; /* Adjust bottom padding to ensure footer is visible */
+}
+
+.top_nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.padd0{
+  padding: 0;
+}
+.lang-select select {
+  border: 1px solid #202020;
+  padding: 6px 20px;
+  border-radius: 6px;
+  color: #202020;
+}
+.lang-select select:hover,
+.lang-select select:focus{
+  background-color: #fff;
+  border: 1px solid green;
+  color: green;
+  outline: 0;
+}
+
+.rightBody{
+  min-height: 430px;
+}
+.leftb_body
+{
+  min-height: 284px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}

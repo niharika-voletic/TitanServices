@@ -1,0 +1,398 @@
+      body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fbff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            margin: 0;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1e293b;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 15px;
+        }
+
+        .stat {
+            background: #334155;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* Alert */
+        .alert {
+            background: #dc2626;
+            color: white;
+            padding: 15px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: none;
+            animation: blink 1s infinite;
+            border-radius: 6px;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0.4; }
+        }
+
+        /* Controls */
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        input, select {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            background: white;
+            border-collapse: collapse;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #f1f5f9;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 14px;
+        }
+
+        tr:hover {
+            background: #f9fafb;
+        }
+
+        .badge {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .safe {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .danger {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .battery-low {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        .actions button {
+            padding: 6px 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        .track {
+            background: #2563eb;
+            color: white;
+        }
+
+        .lock {
+            background: #6b7280;
+            color: white;
+        }
+
+        /* Modal */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            width: 360px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .modal-actions {
+            text-align: right;
+            margin-top: 15px;
+        }
+
+
+.modal-actions button {
+    padding: 8px 14px;
+    margin-left: 10px;
+    /*padding: 10px 20px;*/
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.16);
+}
+
+/* Allow Button - Green */
+.modal-actions button:nth-child(2) {
+    background-color: #28a745;  /* Bootstrap Success Green */
+    color: white;
+}
+
+.modal-actions button:nth-child(2):hover {
+    background-color: #218838;
+}
+
+/* Block Button - Red */
+.modal-actions button:nth-child(1) {
+    background-color: #dc3545;  /* Bootstrap Danger Red */
+    color: white;
+}
+
+.modal-actions button:nth-child(1):hover {
+    background-color: #c82333;
+}
+
+/* Add a slight scale effect on hover for both */
+.modal-actions button:hover {
+    transform: scale(1.05);
+}
+
+/* Sidebar styles */
+.sidebar {
+	background-color: #121c2c;
+	color: white;
+	height: 100vh;
+	width: 250px;
+	position: fixed;
+	top: 0;
+	left: 0;
+	padding-top: 75px;
+}
+
+.sidebar a {
+	color: white;
+	text-decoration: none;
+	display: block;
+	padding: 15px;
+}
+
+.sidebar a:hover {
+	background-color: #1e2b44;
+}
+
+.toggle-switch {
+	position: relative;
+	display: inline-block;
+	width: 50px;
+	height: 25px;
+}
+
+.toggle-switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ff6584;
+	transition: .4s;
+	border-radius: 34px;
+}
+
+.slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 4px;
+	bottom: 3.5px;
+	background-color: white;
+	transition: .4s;
+	border-radius: 50%;
+}
+
+input:checked + .slider {
+	background-color: #4CAF50;
+}
+
+input:checked + .slider:before {
+	transform: translateX(26px);
+}
+
+/* ✅ Disabled switch customization */
+.toggle-switch input:disabled + .slider {
+	background-color: #4CAF50 !important; /* Keep it green */
+	cursor: not-allowed !important;       /* 🚫 Stop symbol */
+	opacity: 1;
+}
+
+.toggle-switch input:disabled + .slider:before {
+	background-color: white;
+}
+
+/* Content styling */
+.content {
+	margin-left: 250px;
+	padding: 20px;
+}
+
+.device-section {
+	background: #fff;
+	padding: 20px;
+	border-radius: 15px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	margin-bottom: 20px;
+}
+
+.device-section h5 {
+	font-weight: 600;
+	font-size: 20px;
+	margin-bottom: 30px;
+}
+
+.row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.col-md-4 {
+	flex: 1 1 calc(33.333% - 20px);
+}
+
+.col-md-4 img {
+	width: 100%;
+	max-width: 100px;
+}
+
+/* Circle styles */
+.circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.red {
+    background-color: red;
+}
+
+.gray {
+    background-color: gray;
+}
+
+
+@media screen and (min-width:150px) and (max-width:992px) {
+	.content {
+     margin-left: 0px !important; }
+     .sidebar {
+    top:58px !important;
+    z-index: 9999;}
+    #defaultBtn {
+   display:none !important}
+
+}
+
+
+  .circle1 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    margin-right: 8px;
+  }
+  .red {
+    background-color: red;
+  }
+  .green {
+    background-color: green;
+  }
+/* dashboard.css */
+.titan-alert {
+    display: none;
+    background: #dc3545;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+/* 🚨 Full Screen Red Alert */
+#fullScreenAlert {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 0, 0, 0.9);
+    display: none;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Alert Text */
+#fullScreenAlert .alert-content {
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    animation: shake 0.5s infinite;
+}
+
+/* Little shake animation (psychological impact 😈) */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+
+.asset-tag {
+    min-width: 100px;
+    white-space: nowrap;
+}
